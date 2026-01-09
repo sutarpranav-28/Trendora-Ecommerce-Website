@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trend | e-commerce website</title>
+    
+    <style>  
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        /* Make the body fully utilize the screen space */
+        body {
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        /* The container keeps content centered */
+        .container{
+            max-width: 1300px;
+            margin:auto;
+            padding-left:25px;
+            padding-right:25px;
+        }
+
+        /* --- Full-Width Header and Light Pink Background --- */
+        .header{
+            background: radial-gradient(#f0efef, #b4a0a3); 
+            padding-bottom: 50px; 
+        }
+        .header .row{
+            margin-top:70px;
+        }
+        /* --- End Full-Width Header --- */
+
+        .navbar{
+            display:flex;
+            align-items: center;
+            padding: 20px;
+        }
+        nav{
+            flex:1;
+            text-align:right;
+        }
+        nav ul {
+            display:inline-block;
+            list-style-type: none;
+        }
+        nav ul li{ 
+            display:inline-block;
+            margin-right:20px;
+        }
+        a{
+            text-decoration: none;
+            color:#000000;
+        }
+        p{ 
+            color:#555
+        }
+        
+        .row{
+            display:flex;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .col-2{
+            flex-basis:50%;
+            min-width: 300px;
+        }
+        .col-2 img{ 
+            max-width:100%;
+            padding: 50px 0;
+        }
+        .col-2 h1{
+            font-size:50px;
+            line-height:60px;
+            margin: 25px 0;
+        } 
+        .btn{
+            display: inline-block;
+            background: #d83520;
+            color:white;
+            padding: 8px 30px;
+            margin: 30px 0;
+            border-radius: 30px;
+            transition: background 0.5s ;
+        }
+        .btn:hover{
+            background:rgb(76, 76, 69) ;
+        }
+        
+        .categories{
+            margin:70px 0;
+        }
+        .col-3{
+            flex-basis:30%;
+            min-width:250px;
+            margin-bottom: 30px;
+            padding: 10px; 
+            text-align: center; 
+        }
+        .col-3 img{
+            width: 100%;
+            transition: transform 0.5s; 
+        }
+        .col-3 img:hover {
+            transform: translateY(-5px);
+        }
+        .small-container{
+            max-width:1080px;
+            margin:auto;
+            padding-left: 25px;
+            padding-right:25px ;
+        }
+        .col-4{
+            flex-basis: 25%;
+            padding:10px;
+            min-width:200px;
+            margin-bottom: 50px;
+            text-align: center;
+            transition: transform 0.5s;
+        }
+        .col-4:hover {
+            transform: translateY(-5px); 
+        }
+        .col-4 img{
+            width: 100%;
+        }
+        .title{
+            text-align:center;
+            margin:0 auto 80px;
+            position: relative;
+            line-height: 60px;
+            color: red;
+        }
+        h4{
+            color:#555;
+            font-weight:normal;
+        }
+        
+        /* Star Rating Styling */
+        .rating p {
+             font-size: 20px;
+             color: #ff9529; /* Gold/Yellow for stars */
+        }
+
+        /* --- Footer Styles --- */
+        .footer{
+            background: #000;
+            color: #8a8a8a;
+            font-size:14px;
+            padding:60px 0 20px;
+        }
+        .footer p{
+            color: #8a8a8a;
+        }
+        .footer h3{
+            color:#fff;
+            margin-bottom: 20px;
+        }
+        /* Footer Column Alignment */
+        .footer .row {
+            align-items: flex-start;
+            text-align: left;
+        }
+        .footer-col-1, .footer-col-2, .footer-col-3, .footer-col-4 {
+            min-width: 250px;
+            margin-bottom: 20px;
+        }
+        .footer-col-1 {
+            flex-basis: 30%;
+        }
+        .footer-col-2 {
+            flex-basis: 20%;
+            text-align: center;
+        }
+        .footer-col-2 img {
+            width: 180px;
+            margin-bottom: 10px;
+        }
+        .footer-col-3, .footer-col-4 {
+            flex-basis: 15%;
+        }
+        .footer ul li {
+            list-style: none; 
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header"> 
+        <div class ="container"> 
+            <div class="navbar">
+                <div class="logo">
+                    <img src="https://i.pinimg.com/736x/8b/51/36/8b5136f73a03e5c8823a5408a649fc81.jpg" alt="logo" width ="150px">
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="">home</a></li>
+                        <li><a href="">Product</a></li>
+                        <li><a href="">About</a></li>
+                        <li><a href="">Contact</a></li>
+                        <li><a href="">Account</a></li>
+                    </ul>
+                </nav>
+                <img src="https://i.pinimg.com/1200x/7f/24/92/7f249252404646c08d90976505cb6937.jpg" alt="cart" width="30px" height="30px">
+            </div>
+
+            <div class ="row">
+                <div class ="col-2">
+                    <h1>give your workout <br>a new style</h1>
+                    <p> sucess isnt always about greatness.its about consistencey. and hard work<br> hard work gains sucess.greatness will come.</p>
+                    <a href ="" class ="btn">explore now</a>
+                </div>
+                <div class="col-2">
+                    <img src="https://i.pinimg.com/736x/1c/55/c2/1c55c297248ae326f9d20342a2864d02.jpg" >
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class ="container">
+        <div class="categories">
+            <div class ="small-container">
+                <div class="row">
+                    <div class="col-3">
+                        <img src="https://i.pinimg.com/1200x/8d/44/76/8d4476aad26ec7d36e2ee28be27edd82.jpg">
+                    </div>
+                    <div class="col-3">
+                        <img src="https://i.pinimg.com/1200x/79/58/9d/79589d73d9fcbae4266ca29998d16c7f.jpg">
+                    </div>
+                    <div class="col-3">
+                        <img src="https://i.pinimg.com/736x/cd/48/de/cd48dee03d61c03f0ac336167e94daf3.jpg">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="small-container">
+            <h2 class="title">Featured Product</h2>
+
+            <div class="row"> 
+                <div class="col-4">
+                    <img src="https://i.pinimg.com/736x/da/6a/1b/da6a1b051fb0d746543342e6460b24a3.jpg">
+                    <h4>Orange-t shirt</h4>
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>$999</p>
+                </div>
+                <div class="col-4">
+                    <img src="https://i.pinimg.com/1200x/c8/25/f6/c825f6349acce996cd8c016ee02fe327.jpg">
+                    <h4>sandwhite shirt</h4>
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>$1599</p>
+                </div>
+                <div class="col-4">
+                    <img src="https://i.pinimg.com/736x/d2/39/8f/d2398f1066ac34a69ffc2959a12b1646.jpg">
+                    <h4>green shirt</h4>
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>$1250</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="small-container">
+            <h2 class="title">Trendora vibes</h2>
+
+            <div class="row"> 
+                <div class="col-4">
+                    <img src="https://i.pinimg.com/1200x/b8/47/1e/b8471e222a737347f1894e79dc6c6fd3.jpg">
+                    <h4>Yellow shirt</h4>
+                    <p>⭐⭐⭐⭐</p>
+                    <p>$999</p>
+                    <a href="" class="btn">Buy now &#8594</a> 
+                </div>
+                <div class="col-4">
+                    <img src="https://i.pinimg.com/1200x/4f/42/d6/4f42d6053221ac57447be20bf687f3ad.jpg">
+                    <h4>black shirt</h4>
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>$1599</p>
+                    <a href="" class="btn">Buy now &#8594</a> 
+                </div>
+                <div class="col-4">
+                    <img src="https://i.pinimg.com/736x/80/09/56/800956d6138d45741b88147dc994cc24.jpg">
+                    <h4>zara dark</h4>
+                    <p>⭐⭐⭐⭐</p>
+                    <p>$1250</p>
+                    <a href="" class="btn">Buy now &#8594</a> 
+                </div>
+            </div>
+        </div>
+    </div> <div class="footer">
+        <div class="container">
+            <div class="row"> 
+                <div class="footer-col-1">
+                    <h3>Download Our App</h3>
+                    <p>Download app for Android and iOS mobile phone.</p>
+                </div>
+
+                <div class="footer-col-2">
+                    <img src="https://i.pinimg.com/736x/8b/51/36/8b5136f73a03e5c8823a5408a649fc81.jpg" alt="Logo">
+                    <p>Our purpose is to sustainably make the pleasure and benefits of sports accessible to many.</p>
+                </div>
+
+                <div class="footer-col-3">
+                    <h3>Useful links</h3>
+                    <ul>
+                        <li>Coupons</li>
+                        <li>Blog Post</li>
+                        <li>Return Policy</li>
+                        <li>Join Affiliate</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col-4">
+                    <h3>Follow us</h3>
+                    <ul>
+                        <li>Facebook</li>
+                        <li>Instagram</li>
+                        <li>YouTube</li>
+                        <li>Twitter</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
